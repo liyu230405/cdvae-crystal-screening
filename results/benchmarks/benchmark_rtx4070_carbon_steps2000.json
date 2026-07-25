@@ -1,0 +1,106 @@
+{
+  "experiment": "rtx4070_carbon_steps2000",
+  "dataset": "carbon",
+  "total": 64,
+  "readable": 64,
+  "readable_rate": 1.0,
+  "comp_valid": 64,
+  "comp_valid_rate": 1.0,
+  "struct_valid": 62,
+  "struct_valid_rate": 0.96875,
+  "valid": 62,
+  "valid_rate": 0.96875,
+  "strict_valid_min_distance_ge_1a": 62,
+  "strict_valid_min_distance_ge_1a_rate": 0.96875,
+  "unique_formula_count": 1,
+  "unique_structure_count": 25,
+  "unique_structure_rate_among_valid": 0.4032258064516129,
+  "novel_formula_count": 0,
+  "novel_formula_rate_among_valid": 0.0,
+  "novel_structure_count": 7,
+  "novel_structure_rate_among_valid": 0.11290322580645161,
+  "vun_count": 6,
+  "vun_rate": 0.09375,
+  "strict_vun_count": 6,
+  "strict_vun_rate": 0.09375,
+  "formula_entropy": -0.0,
+  "train_formula_entropy": -0.0,
+  "element_coverage_count": 1,
+  "element_coverage_rate_vs_train": 1.0,
+  "generated_element_count": 1,
+  "train_element_count": 1,
+  "top_generated_formulas": [
+    [
+      "C",
+      62
+    ]
+  ],
+  "top_train_formulas": [
+    [
+      "C",
+      2000
+    ]
+  ],
+  "distribution_fit": {
+    "density": {
+      "generated": {
+        "min": 2.6051042140708147,
+        "mean": 2.8431657783351487,
+        "median": 2.831553151260182,
+        "max": 3.2134800607285228
+      },
+      "train": {
+        "min": 2.2178980711477285,
+        "mean": 3.1708682287801206,
+        "median": 3.2721354635221918,
+        "max": 3.673991119228427
+      },
+      "wasserstein": 0.33081336866651295
+    },
+    "volume": {
+      "generated": {
+        "min": 40.550350595792665,
+        "mean": 56.428484206602555,
+        "median": 56.04711253119576,
+        "max": 84.21590920160641
+      },
+      "train": {
+        "min": 32.572313852959894,
+        "mean": 58.299904667168114,
+        "median": 53.09361156190205,
+        "max": 164.24474292454187
+      },
+      "wasserstein": 9.720958318732027
+    },
+    "num_sites": {
+      "generated": {
+        "min": 6.0,
+        "mean": 8.03225806451613,
+        "median": 8.0,
+        "max": 12.0
+      },
+      "train": {
+        "min": 6.0,
+        "mean": 9.226,
+        "median": 8.0,
+        "max": 24.0
+      },
+      "wasserstein": 1.693548387096774
+    },
+    "num_elements": {
+      "generated": {
+        "min": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "max": 1.0
+      },
+      "train": {
+        "min": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "max": 1.0
+      },
+      "wasserstein": 0.0
+    }
+  }
+}

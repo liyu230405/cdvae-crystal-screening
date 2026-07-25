@@ -1,0 +1,18 @@
+{
+  "num_cifs": 64,
+  "parse_success_rate": 1.0,
+  "chgnet_success_rate": 1.0,
+  "relax_success_rate": null,
+  "initial_energy_per_atom_mean": -4.236259849742055,
+  "initial_energy_per_atom_median": -4.380673885345459,
+  "initial_energy_per_atom_min": -10.904754638671875,
+  "initial_energy_per_atom_max": 7.5923004150390625,
+  "initial_max_force_mean": 4.022515677894649,
+  "initial_max_force_median": 2.008682891615127,
+  "initial_max_force_min": 2.9802322387695312e-08,
+  "initial_max_force_max": 31.424261623587686,
+  "elapsed_s_mean": 0.10550000000000001,
+  "elapsed_s_median": 0.08499999999999999,
+  "elapsed_s_min": 0.026,
+  "elapsed_s_max": 0.448
+}

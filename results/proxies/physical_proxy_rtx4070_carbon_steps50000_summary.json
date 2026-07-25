@@ -1,0 +1,38 @@
+{
+  "checkpoint": "rtx4070_carbon_steps50000",
+  "cif_dir": "generated_crystals/rtx4070_carbon_steps50000_gen",
+  "total_cifs": 256,
+  "parse_success_rate": 1.0,
+  "min_distance_pass_rate": 0.87890625,
+  "density_reasonable_rate": 1.0,
+  "volume_per_atom_reasonable_rate": 1.0,
+  "lattice_abnormal_rate": 0.0,
+  "radius_collision_rate": 0.046875,
+  "oxidation_guess_success_rate": 1.0,
+  "charge_neutral_candidate_rate": 1.0,
+  "ewald_success_rate": 1.0,
+  "hard_filter_pass_count": 225,
+  "hard_filter_pass_rate": 0.87890625,
+  "reason_counts": [
+    [
+      "ok",
+      256
+    ]
+  ],
+  "ewald_reason_counts": [
+    [
+      "",
+      256
+    ]
+  ],
+  "mean_density": 3.0299853526251566,
+  "median_density": 3.010904456521368,
+  "mean_volume_per_atom": 6.679894513655194,
+  "median_volume_per_atom": 6.624003162708938,
+  "mean_min_pair_distance": 1.23365343323783,
+  "median_min_pair_distance": 1.3078924650601533,
+  "mean_min_radius_ratio": 0.9206368904759924,
+  "median_min_radius_ratio": 0.976039153029965,
+  "mean_ewald_energy_per_atom": 0.0,
+  "median_ewald_energy_per_atom": 0.0
+}

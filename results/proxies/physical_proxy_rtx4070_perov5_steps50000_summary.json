@@ -1,0 +1,42 @@
+{
+  "checkpoint": "rtx4070_perov5_steps50000",
+  "cif_dir": "generated_crystals/rtx4070_perov5_steps50000_gen",
+  "total_cifs": 512,
+  "parse_success_rate": 1.0,
+  "min_distance_pass_rate": 0.994140625,
+  "density_reasonable_rate": 1.0,
+  "volume_per_atom_reasonable_rate": 1.0,
+  "lattice_abnormal_rate": 0.0,
+  "radius_collision_rate": 0.009765625,
+  "oxidation_guess_success_rate": 0.912109375,
+  "charge_neutral_candidate_rate": 0.912109375,
+  "ewald_success_rate": 0.912109375,
+  "hard_filter_pass_count": 462,
+  "hard_filter_pass_rate": 0.90234375,
+  "reason_counts": [
+    [
+      "ok",
+      512
+    ]
+  ],
+  "ewald_reason_counts": [
+    [
+      "",
+      467
+    ],
+    [
+      "no_oxidation_states",
+      45
+    ]
+  ],
+  "mean_density": 6.035446092501224,
+  "median_density": 5.841059190666498,
+  "mean_volume_per_atom": 14.491818996106433,
+  "median_volume_per_atom": 14.009533070660694,
+  "mean_min_pair_distance": 1.9838969152784334,
+  "median_min_pair_distance": 1.9849001794353072,
+  "mean_min_radius_ratio": 0.8896075174557914,
+  "median_min_radius_ratio": 0.8766775675198327,
+  "mean_ewald_energy_per_atom": -34.510640525418296,
+  "median_ewald_energy_per_atom": -32.359207723903836
+}

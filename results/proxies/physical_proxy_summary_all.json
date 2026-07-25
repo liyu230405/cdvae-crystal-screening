@@ -1,0 +1,360 @@
+[
+  {
+    "checkpoint": "rtx4070_perov5_steps500_v2",
+    "cif_dir": "generated_crystals/rtx4070_perov5_steps500_v2_gen",
+    "total_cifs": 64,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.78125,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.203125,
+    "oxidation_guess_success_rate": 0.875,
+    "charge_neutral_candidate_rate": 0.875,
+    "ewald_success_rate": 0.875,
+    "hard_filter_pass_count": 43,
+    "hard_filter_pass_rate": 0.671875,
+    "reason_counts": [
+      [
+        "ok",
+        64
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        56
+      ],
+      [
+        "no_oxidation_states",
+        8
+      ]
+    ],
+    "mean_density": 5.541141563837719,
+    "median_density": 5.599962910052742,
+    "mean_volume_per_atom": 14.529150910223256,
+    "median_volume_per_atom": 14.552655151854058,
+    "mean_min_pair_distance": 1.627081545895559,
+    "median_min_pair_distance": 2.036257361952152,
+    "mean_min_radius_ratio": 0.7350307548117863,
+    "median_min_radius_ratio": 0.829075454760416,
+    "mean_ewald_energy_per_atom": -66.25670269044495,
+    "median_ewald_energy_per_atom": -32.13483125729459
+  },
+  {
+    "checkpoint": "rtx4070_perov5_steps5000",
+    "cif_dir": "generated_crystals/rtx4070_perov5_steps5000_gen",
+    "total_cifs": 256,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.9921875,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.015625,
+    "oxidation_guess_success_rate": 0.953125,
+    "charge_neutral_candidate_rate": 0.953125,
+    "ewald_success_rate": 0.953125,
+    "hard_filter_pass_count": 240,
+    "hard_filter_pass_rate": 0.9375,
+    "reason_counts": [
+      [
+        "ok",
+        256
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        244
+      ],
+      [
+        "no_oxidation_states",
+        12
+      ]
+    ],
+    "mean_density": 5.923059802905622,
+    "median_density": 5.694476510251345,
+    "mean_volume_per_atom": 14.404526605787494,
+    "median_volume_per_atom": 14.241356578482442,
+    "mean_min_pair_distance": 2.012622423972262,
+    "median_min_pair_distance": 2.023199151694028,
+    "mean_min_radius_ratio": 0.8980489260263613,
+    "median_min_radius_ratio": 0.8703444639341511,
+    "mean_ewald_energy_per_atom": -34.32326125215549,
+    "median_ewald_energy_per_atom": -33.02211674925651
+  },
+  {
+    "checkpoint": "rtx4070_perov5_steps20000",
+    "cif_dir": "generated_crystals/rtx4070_perov5_steps20000_gen",
+    "total_cifs": 512,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.994140625,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.013671875,
+    "oxidation_guess_success_rate": 0.92578125,
+    "charge_neutral_candidate_rate": 0.92578125,
+    "ewald_success_rate": 0.92578125,
+    "hard_filter_pass_count": 466,
+    "hard_filter_pass_rate": 0.91015625,
+    "reason_counts": [
+      [
+        "ok",
+        512
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        474
+      ],
+      [
+        "no_oxidation_states",
+        38
+      ]
+    ],
+    "mean_density": 5.968473791316816,
+    "median_density": 5.807239404094758,
+    "mean_volume_per_atom": 14.453026616888494,
+    "median_volume_per_atom": 13.980515317512065,
+    "mean_min_pair_distance": 2.002553470912422,
+    "median_min_pair_distance": 2.007036377809639,
+    "mean_min_radius_ratio": 0.9048364237482308,
+    "median_min_radius_ratio": 0.882487583255892,
+    "mean_ewald_energy_per_atom": -36.58654507350171,
+    "median_ewald_energy_per_atom": -34.43958753939887
+  },
+  {
+    "checkpoint": "rtx4070_perov5_steps50000",
+    "cif_dir": "generated_crystals/rtx4070_perov5_steps50000_gen",
+    "total_cifs": 512,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.994140625,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.009765625,
+    "oxidation_guess_success_rate": 0.912109375,
+    "charge_neutral_candidate_rate": 0.912109375,
+    "ewald_success_rate": 0.912109375,
+    "hard_filter_pass_count": 462,
+    "hard_filter_pass_rate": 0.90234375,
+    "reason_counts": [
+      [
+        "ok",
+        512
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        467
+      ],
+      [
+        "no_oxidation_states",
+        45
+      ]
+    ],
+    "mean_density": 6.035446092501224,
+    "median_density": 5.841059190666498,
+    "mean_volume_per_atom": 14.491818996106433,
+    "median_volume_per_atom": 14.009533070660694,
+    "mean_min_pair_distance": 1.9838969152784334,
+    "median_min_pair_distance": 1.9849001794353072,
+    "mean_min_radius_ratio": 0.8896075174557914,
+    "median_min_radius_ratio": 0.8766775675198327,
+    "mean_ewald_energy_per_atom": -34.510640525418296,
+    "median_ewald_energy_per_atom": -32.359207723903836
+  },
+  {
+    "checkpoint": "rtx4070_carbon_steps500",
+    "cif_dir": "generated_crystals/rtx4070_carbon_steps500_gen",
+    "total_cifs": 32,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.9375,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.03125,
+    "oxidation_guess_success_rate": 1.0,
+    "charge_neutral_candidate_rate": 1.0,
+    "ewald_success_rate": 1.0,
+    "hard_filter_pass_count": 30,
+    "hard_filter_pass_rate": 0.9375,
+    "reason_counts": [
+      [
+        "ok",
+        32
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        32
+      ]
+    ],
+    "mean_density": 2.6793685003826337,
+    "median_density": 2.6652801082899513,
+    "mean_volume_per_atom": 7.46111586611214,
+    "median_volume_per_atom": 7.4829908319930265,
+    "mean_min_pair_distance": 1.2145026224595177,
+    "median_min_pair_distance": 1.2600305248423,
+    "mean_min_radius_ratio": 0.9063452406414312,
+    "median_min_radius_ratio": 0.9403212871957463,
+    "mean_ewald_energy_per_atom": 0.0,
+    "median_ewald_energy_per_atom": 0.0
+  },
+  {
+    "checkpoint": "rtx4070_carbon_steps2000",
+    "cif_dir": "generated_crystals/rtx4070_carbon_steps2000_gen",
+    "total_cifs": 64,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.96875,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.03125,
+    "oxidation_guess_success_rate": 1.0,
+    "charge_neutral_candidate_rate": 1.0,
+    "ewald_success_rate": 1.0,
+    "hard_filter_pass_count": 62,
+    "hard_filter_pass_rate": 0.96875,
+    "reason_counts": [
+      [
+        "ok",
+        64
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        64
+      ]
+    ],
+    "mean_density": 2.8438784645770485,
+    "median_density": 2.831553151260182,
+    "mean_volume_per_atom": 7.025486211918794,
+    "median_volume_per_atom": 7.043568303735385,
+    "mean_min_pair_distance": 1.2516810548598243,
+    "median_min_pair_distance": 1.269514201011762,
+    "mean_min_radius_ratio": 0.9340903394476301,
+    "median_min_radius_ratio": 0.9473986574714641,
+    "mean_ewald_energy_per_atom": 0.0,
+    "median_ewald_energy_per_atom": 0.0
+  },
+  {
+    "checkpoint": "rtx4070_carbon_steps5000",
+    "cif_dir": "generated_crystals/rtx4070_carbon_steps5000_gen",
+    "total_cifs": 128,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.9609375,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.0078125,
+    "oxidation_guess_success_rate": 1.0,
+    "charge_neutral_candidate_rate": 1.0,
+    "ewald_success_rate": 1.0,
+    "hard_filter_pass_count": 123,
+    "hard_filter_pass_rate": 0.9609375,
+    "reason_counts": [
+      [
+        "ok",
+        128
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        128
+      ]
+    ],
+    "mean_density": 2.875288822892186,
+    "median_density": 2.8699676364312916,
+    "mean_volume_per_atom": 6.960168937997608,
+    "median_volume_per_atom": 6.94929037114839,
+    "mean_min_pair_distance": 1.3106578844516945,
+    "median_min_pair_distance": 1.3289331708597283,
+    "mean_min_radius_ratio": 0.9781028988445482,
+    "median_min_radius_ratio": 0.9917411722833793,
+    "mean_ewald_energy_per_atom": 0.0,
+    "median_ewald_energy_per_atom": 0.0
+  },
+  {
+    "checkpoint": "rtx4070_carbon_steps20000",
+    "cif_dir": "generated_crystals/rtx4070_carbon_steps20000_gen",
+    "total_cifs": 256,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.90625,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.05859375,
+    "oxidation_guess_success_rate": 1.0,
+    "charge_neutral_candidate_rate": 1.0,
+    "ewald_success_rate": 1.0,
+    "hard_filter_pass_count": 232,
+    "hard_filter_pass_rate": 0.90625,
+    "reason_counts": [
+      [
+        "ok",
+        256
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        256
+      ]
+    ],
+    "mean_density": 2.9323661831038836,
+    "median_density": 2.886783930417667,
+    "mean_volume_per_atom": 6.896417687771853,
+    "median_volume_per_atom": 6.9088083384197985,
+    "mean_min_pair_distance": 1.244810316998685,
+    "median_min_pair_distance": 1.3083509916477687,
+    "mean_min_radius_ratio": 0.9289629231333469,
+    "median_min_radius_ratio": 0.9763813370505736,
+    "mean_ewald_energy_per_atom": 0.0,
+    "median_ewald_energy_per_atom": 0.0
+  },
+  {
+    "checkpoint": "rtx4070_carbon_steps50000",
+    "cif_dir": "generated_crystals/rtx4070_carbon_steps50000_gen",
+    "total_cifs": 256,
+    "parse_success_rate": 1.0,
+    "min_distance_pass_rate": 0.87890625,
+    "density_reasonable_rate": 1.0,
+    "volume_per_atom_reasonable_rate": 1.0,
+    "lattice_abnormal_rate": 0.0,
+    "radius_collision_rate": 0.046875,
+    "oxidation_guess_success_rate": 1.0,
+    "charge_neutral_candidate_rate": 1.0,
+    "ewald_success_rate": 1.0,
+    "hard_filter_pass_count": 225,
+    "hard_filter_pass_rate": 0.87890625,
+    "reason_counts": [
+      [
+        "ok",
+        256
+      ]
+    ],
+    "ewald_reason_counts": [
+      [
+        "",
+        256
+      ]
+    ],
+    "mean_density": 3.0299853526251566,
+    "median_density": 3.010904456521368,
+    "mean_volume_per_atom": 6.679894513655194,
+    "median_volume_per_atom": 6.624003162708938,
+    "mean_min_pair_distance": 1.23365343323783,
+    "median_min_pair_distance": 1.3078924650601533,
+    "mean_min_radius_ratio": 0.9206368904759924,
+    "median_min_radius_ratio": 0.976039153029965,
+    "mean_ewald_energy_per_atom": 0.0,
+    "median_ewald_energy_per_atom": 0.0
+  }
+]

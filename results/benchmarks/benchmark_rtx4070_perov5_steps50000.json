@@ -1,0 +1,258 @@
+{
+  "experiment": "rtx4070_perov5_steps50000",
+  "dataset": "perov",
+  "total": 512,
+  "readable": 512,
+  "readable_rate": 1.0,
+  "comp_valid": 507,
+  "comp_valid_rate": 0.990234375,
+  "struct_valid": 512,
+  "struct_valid_rate": 1.0,
+  "valid": 507,
+  "valid_rate": 0.990234375,
+  "strict_valid_min_distance_ge_1a": 505,
+  "strict_valid_min_distance_ge_1a_rate": 0.986328125,
+  "unique_formula_count": 492,
+  "unique_structure_count": 496,
+  "unique_structure_rate_among_valid": 0.9783037475345168,
+  "novel_formula_count": 413,
+  "novel_formula_rate_among_valid": 0.814595660749507,
+  "novel_structure_count": 463,
+  "novel_structure_rate_among_valid": 0.9132149901380671,
+  "vun_count": 453,
+  "vun_rate": 0.884765625,
+  "strict_vun_count": 451,
+  "strict_vun_rate": 0.880859375,
+  "formula_entropy": 6.187496377522583,
+  "train_formula_entropy": 7.517031650694176,
+  "element_coverage_count": 56,
+  "element_coverage_rate_vs_train": 1.0,
+  "generated_element_count": 56,
+  "train_element_count": 56,
+  "top_generated_formulas": [
+    [
+      "HgPtNOF",
+      2
+    ],
+    [
+      "CdMoNOF",
+      2
+    ],
+    [
+      "Sb2NO2",
+      2
+    ],
+    [
+      "Ge2NO2",
+      2
+    ],
+    [
+      "MnOsO2F",
+      2
+    ],
+    [
+      "Sn2NO2",
+      2
+    ],
+    [
+      "TaCoN2O",
+      2
+    ],
+    [
+      "CdCuSO2",
+      2
+    ],
+    [
+      "CdCuNO2",
+      2
+    ],
+    [
+      "HfVO2F",
+      2
+    ],
+    [
+      "AgSnNOF",
+      2
+    ],
+    [
+      "VFeNOF",
+      2
+    ],
+    [
+      "ZrRuN2O",
+      2
+    ],
+    [
+      "HgTeN3",
+      2
+    ],
+    [
+      "TaBiO2F",
+      2
+    ],
+    [
+      "BaTlO3",
+      1
+    ],
+    [
+      "SnSbNO2",
+      1
+    ],
+    [
+      "BaScO3",
+      1
+    ],
+    [
+      "RbBiNO2",
+      1
+    ],
+    [
+      "SnPbSO2",
+      1
+    ]
+  ],
+  "top_train_formulas": [
+    [
+      "MgRhN3",
+      2
+    ],
+    [
+      "BaYNOF",
+      2
+    ],
+    [
+      "HfBO2F",
+      2
+    ],
+    [
+      "InRhN2O",
+      2
+    ],
+    [
+      "CuWN3",
+      2
+    ],
+    [
+      "AlBNOF",
+      2
+    ],
+    [
+      "ZnAgNO2",
+      2
+    ],
+    [
+      "CsCoN3",
+      2
+    ],
+    [
+      "AgSbO3",
+      2
+    ],
+    [
+      "CsCdSO2",
+      2
+    ],
+    [
+      "MgAgNO2",
+      2
+    ],
+    [
+      "LaBeN2O",
+      2
+    ],
+    [
+      "RbSbO2F",
+      2
+    ],
+    [
+      "HfIrSO2",
+      2
+    ],
+    [
+      "LaPdN3",
+      2
+    ],
+    [
+      "NaZnNOF",
+      2
+    ],
+    [
+      "RbPdO3",
+      2
+    ],
+    [
+      "GaWNO2",
+      2
+    ],
+    [
+      "CoAsO3",
+      2
+    ],
+    [
+      "TiGaSO2",
+      2
+    ]
+  ],
+  "distribution_fit": {
+    "density": {
+      "generated": {
+        "min": 1.8380686768821877,
+        "mean": 6.054111627992419,
+        "median": 5.859236674121264,
+        "max": 12.064929249892764
+      },
+      "train": {
+        "min": 1.2793875962277421,
+        "mean": 5.86418000097456,
+        "median": 5.68440068299312,
+        "max": 12.039015296064708
+      },
+      "wasserstein": 0.19739088117617193
+    },
+    "volume": {
+      "generated": {
+        "min": 37.33875018220582,
+        "mean": 72.28175688202977,
+        "median": 69.99245079167845,
+        "max": 135.53377233811992
+      },
+      "train": {
+        "min": 37.43791998844932,
+        "mean": 72.5041817387479,
+        "median": 69.97159540600978,
+        "max": 180.35102577443462
+      },
+      "wasserstein": 1.7640733616222632
+    },
+    "num_sites": {
+      "generated": {
+        "min": 5.0,
+        "mean": 5.0,
+        "median": 5.0,
+        "max": 5.0
+      },
+      "train": {
+        "min": 5.0,
+        "mean": 5.0,
+        "median": 5.0,
+        "max": 5.0
+      },
+      "wasserstein": 0.0
+    },
+    "num_elements": {
+      "generated": {
+        "min": 3.0,
+        "mean": 3.9388560157790926,
+        "median": 4.0,
+        "max": 5.0
+      },
+      "train": {
+        "min": 2.0,
+        "mean": 3.8525,
+        "median": 4.0,
+        "max": 5.0
+      },
+      "wasserstein": 0.08635601577909272
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "checkpoint": "random_sub_mp20_baseline",
+  "cif_dir": "generated_crystals/random_sub_mp20_baseline_gen",
+  "total_cifs": 64,
+  "parse_success_rate": 1.0,
+  "min_distance_pass_rate": 1.0,
+  "density_reasonable_rate": 0.984375,
+  "volume_per_atom_reasonable_rate": 1.0,
+  "lattice_abnormal_rate": 0.09375,
+  "radius_collision_rate": 0.3125,
+  "oxidation_guess_success_rate": 0.09375,
+  "charge_neutral_candidate_rate": 0.09375,
+  "ewald_success_rate": 0.09375,
+  "hard_filter_pass_count": 3,
+  "hard_filter_pass_rate": 0.046875,
+  "reason_counts": [
+    [
+      "ok",
+      64
+    ]
+  ],
+  "ewald_reason_counts": [
+    [
+      "no_oxidation_states",
+      58
+    ],
+    [
+      "",
+      6
+    ]
+  ],
+  "mean_density": 9.777416662571289,
+  "median_density": 8.696265198004859,
+  "mean_volume_per_atom": 22.073792107496608,
+  "median_volume_per_atom": 20.83384002675256,
+  "mean_min_pair_distance": 2.5659341386844368,
+  "median_min_pair_distance": 2.5584290763983732,
+  "mean_min_radius_ratio": 0.702362014508368,
+  "median_min_radius_ratio": 0.664671527355233,
+  "mean_ewald_energy_per_atom": -21.127218450294084,
+  "median_ewald_energy_per_atom": -17.183326449494693
+}
