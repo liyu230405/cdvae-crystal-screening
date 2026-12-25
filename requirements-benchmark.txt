@@ -3,4 +3,4 @@ pandas>=2.0,<3
 scipy>=1.10,<2
 pymatgen>=2024.8
 ase>=3.23
-smact>=2.5
+smact==2.8
